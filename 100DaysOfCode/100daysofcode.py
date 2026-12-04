@@ -73,21 +73,21 @@
 #Day6
 print("--Hermitcraft Character Quiz--")
 print("Which member are you?")
-q1 = input("Are you a builder? y/n")
+q1 = input("Are you a builder? y/n ")
 if q1 == "y":
     print("Good for you!")
-    q2 = input("Do you have an insatiable hunger for fire and chaos? y/n")
+    q2 = input("Do you have an insatiable hunger for fire and chaos? y/n ")
     if q2 == "y":
         print("Ah, I like you")
-        q3 = input("Finally, do you prefer wheels or sweaters? no caps")
+        q3 = input("Finally, do you prefer wheels or sweaters? no caps ")
         if q3 == "sweaters":
             print("You're Grian!")
         else:
             print("You're Scar!")
     else:
         print("Boring, but ok")
-        q3 = input("Finally, are you upside down? y/n")
-        if q3 = "y":
+        q3 = input("Finally, are you upside down? y/n ")
+        if q3 == "y":
             print("You're Pearl!")
         else:
             print("You're Gem!")
@@ -95,20 +95,20 @@ if q1 == "y":
 
 else:
     print("That's alright, building is very hard!")
-    q2 = input("Are you good at redstone? y/n")
+    q2 = input("Are you good at redstone? y/n ")
     if q2 == "y":
         print("Good for you, redstone is complicated!")
-        q3 = input("Are you a bit of a builder as well? y/n")
+        q3 = input("Are you a bit of a builder as well? y/n ")
         if q3 == "y":
             print("Wow, multitalented")
-            q4 = input("Finally, do you prefer minigames or doors? no caps")
+            q4 = input("Finally, do you prefer minigames or doors? no caps ")
             if q4 == "doors":
                 print("You're Mumbo!")
             else:
                 print("You're Tango!")
         else:
             print("That's okay, you don't have to be good at everything!")
-            q4 = input("Finally, are you part of EGG? y/n")
+            q4 = input("Finally, are you part of EGG? y/n ")
             if q4 == "y":
                 print("You're Etho!")
             else:
@@ -117,7 +117,7 @@ else:
     else:
         print("That's fine, redstone is complicated")
 
-        q3 = input("Are you a bit of a jokester? y/n")
+        q3 = input("Are you a bit of a jokester? y/n ")
         if q3 == "y":
             print("You're Skizz!")
         else:
