@@ -43,28 +43,48 @@
 #print(f"{cook} {food} with {burn} {plant} on a bed of {DIY}")
 
 #Day4
-print("===Your Adventure Simulator===")
-print("You will be asked some questions, then a story will be created about you!")
-name = input("What is your name?: ")
-enemy = input("Who is your enemy?: ")
-superpower = input("If you had a superpower, what would it be?: ")
-print(f"""
-Chapter 1
-It was a dark and stormy night, and {name} was stroling casually through the creepy, haunted castle grounds.
-Suddenly, {name}'s arch-enemy {enemy} appeared!
-However, {name} wasn't worried, as they had the power of {superpower} by their side!""")
-attack = input("Name a type of attack, like a kick: ")
-defend = input("Name a way to defend: ")
-power = input("Name a way you could use your power to attack someone: ")
-print(f"""
-Chapter 2
-Quickly, {enemy} charged at {name}, before trying to attack them with a {attack}
-Luckily, {name} saw it coming, and defended with a {defend}
-Then, {name} quickly used their power to {power}, hitting {enemy} and knocking him out!""")
-friend = input("what is the name of your best friend?: ")
-reward = input("what is your favourite thing?: ")
-print(f"""
-Chapter 3
-with {enemy} defeated, {name} was greeted as a hero
-their best friend {friend}, crowned them monarch of the world
-and {name} was given as many {reward}s as they could want""")
+#print("===Your Adventure Simulator===")
+#print("You will be asked some questions, then a story will be created about you!")
+#name = input("What is your name?: ")
+#enemy = input("Who is your enemy?: ")
+#superpower = input("If you had a superpower, what would it be?: ")
+#print(f"""
+#Chapter 1
+#It was a dark and stormy night, and {name} was stroling casually through the creepy, haunted castle grounds.
+#Suddenly, {name}'s arch-enemy {enemy} appeared!
+#However, {name} wasn't worried, as they had the power of {superpower} by their side!""")
+#attack = input("Name a type of attack, like a kick: ")
+#defend = input("Name a way to defend: ")
+#power = input("Name a way you could use your power to attack someone: ")
+#print(f"""
+#Chapter 2
+#Quickly, {enemy} charged at {name}, before trying to attack them with a {attack}
+#Luckily, {name} saw it coming, and defended with a {defend}
+#Then, {name} quickly used their power to {power}, hitting {enemy} and knocking him out!""")
+#friend = input("what is the name of your best friend?: ")
+#reward = input("what is your favourite thing?: ")
+#print(f"""
+#Chapter 3
+#with {enemy} defeated, {name} was greeted as a hero
+#their best friend {friend}, crowned them monarch of the world
+#and {name} was given as many {reward}s as they could want
+#ps the moon is big""")
+
+#Day6
+print("--Hermitcraft Character Quiz--")
+print("Which member are you?")
+q1 = input("Are you a builder? y/n")
+if q1 == "y":
+    print("Good for you!")
+    q2 = input("Do you have an insatiable hunger for fire and chaos? y/n")
+    if q2 == "y":
+        print("Ah, I like you")
+        q3 = input("Finally, do you prefer wheels or sweaters? no caps")
+        if q3 == "sweaters":
+            print("You're Grian!")
+        else:
+            print("You're Scar!")
+
+
+else:
+    print("That's alright, building is very hard!")
