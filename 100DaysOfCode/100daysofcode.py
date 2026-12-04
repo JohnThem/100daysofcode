@@ -84,7 +84,41 @@ if q1 == "y":
             print("You're Grian!")
         else:
             print("You're Scar!")
+    else:
+        print("Boring, but ok")
+        q3 = input("Finally, are you upside down? y/n")
+        if q3 = "y":
+            print("You're Pearl!")
+        else:
+            print("You're Gem!")
 
 
 else:
     print("That's alright, building is very hard!")
+    q2 = input("Are you good at redstone? y/n")
+    if q2 == "y":
+        print("Good for you, redstone is complicated!")
+        q3 = input("Are you a bit of a builder as well? y/n")
+        if q3 == "y":
+            print("Wow, multitalented")
+            q4 = input("Finally, do you prefer minigames or doors? no caps")
+            if q4 == "doors":
+                print("You're Mumbo!")
+            else:
+                print("You're Tango!")
+        else:
+            print("That's okay, you don't have to be good at everything!")
+            q4 = input("Finally, are you part of EGG? y/n")
+            if q4 == "y":
+                print("You're Etho!")
+            else:
+                print("You're Impulse!")
+
+    else:
+        print("That's fine, redstone is complicated")
+
+        q3 = input("Are you a bit of a jokester? y/n")
+        if q3 == "y":
+            print("You're Skizz!")
+        else:
+            print("Then I have no idea who you are!")
