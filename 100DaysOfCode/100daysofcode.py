@@ -70,55 +70,75 @@
 #and {name} was given as many {reward}s as they could want
 #ps the moon is big""")
 
+#Day5
+#print("--Hermitcraft Character Quiz--")
+#print("Which member are you?")
+#q1 = input("Are you a builder? y/n ")
+#if q1 == "y":
+    #print("Good for you!")
+    #q2 = input("Do you have an insatiable hunger for fire and chaos? y/n ")
+    #if q2 == "y":
+        #print("Ah, I like you")
+        #q3 = input("Finally, do you prefer wheels or sweaters? no caps ")
+        #if q3 == "sweaters":
+            #print("You're Grian!")
+        #else:
+            #print("You're Scar!")
+    #else:
+        #print("Boring, but ok")
+        #q3 = input("Finally, are you upside down? y/n ")
+        #if q3 == "y":
+            #print("You're Pearl!")
+        #else:
+            #print("You're Gem!")
+
+
+#else:
+    #print("That's alright, building is very hard!")
+    #q2 = input("Are you good at redstone? y/n ")
+    #if q2 == "y":
+        #print("Good for you, redstone is complicated!")
+        #q3 = input("Are you a bit of a builder as well? y/n ")
+        #if q3 == "y":
+            #print("Wow, multitalented")
+            #q4 = input("Finally, do you prefer minigames or doors? no caps ")
+            #if q4 == "doors":
+                #print("You're Mumbo!")
+            #else:
+                #print("You're Tango!")
+        #else:
+            #print("That's okay, you don't have to be good at everything!")
+            #q4 = input("Finally, are you part of EGG? y/n ")
+            #if q4 == "y":
+                #print("You're Etho!")
+            #else:
+                #print("You're Impulse!")
+
+    #else:
+        #print("That's fine, redstone is complicated")
+
+        #q3 = input("Are you a bit of a jokester? y/n ")
+        #if q3 == "y":
+            #print("You're Skizz!")
+        #else:
+            #print("Then I have no idea who you are! but the moon is big!")
+
+
 #Day6
-print("--Hermitcraft Character Quiz--")
-print("Which member are you?")
-q1 = input("Are you a builder? y/n ")
-if q1 == "y":
-    print("Good for you!")
-    q2 = input("Do you have an insatiable hunger for fire and chaos? y/n ")
-    if q2 == "y":
-        print("Ah, I like you")
-        q3 = input("Finally, do you prefer wheels or sweaters? no caps ")
-        if q3 == "sweaters":
-            print("You're Grian!")
-        else:
-            print("You're Scar!")
-    else:
-        print("Boring, but ok")
-        q3 = input("Finally, are you upside down? y/n ")
-        if q3 == "y":
-            print("You're Pearl!")
-        else:
-            print("You're Gem!")
+print("LOGIN SYSTEM")
+print("++++++++++++++++++++")
+username = input("What is your username? :")
+password = input("What is your password? :")
 
-
+if username == "Elias" and password == "BiggestBird123":
+    print("Good morrow sire bird")
+    print("The moon is looking big today")
+    print("Please come in")
+elif username == "Idris" and password == "uhuhuhuh123":
+    print("Well hello there big 'dris")
+    print("Please come in")
+elif username == "Jaden" and password == "ILikePuppies123":
+    print("Welcome Jaden, to the land of computers")
+    print("Please come in")
 else:
-    print("That's alright, building is very hard!")
-    q2 = input("Are you good at redstone? y/n ")
-    if q2 == "y":
-        print("Good for you, redstone is complicated!")
-        q3 = input("Are you a bit of a builder as well? y/n ")
-        if q3 == "y":
-            print("Wow, multitalented")
-            q4 = input("Finally, do you prefer minigames or doors? no caps ")
-            if q4 == "doors":
-                print("You're Mumbo!")
-            else:
-                print("You're Tango!")
-        else:
-            print("That's okay, you don't have to be good at everything!")
-            q4 = input("Finally, are you part of EGG? y/n ")
-            if q4 == "y":
-                print("You're Etho!")
-            else:
-                print("You're Impulse!")
-
-    else:
-        print("That's fine, redstone is complicated")
-
-        q3 = input("Are you a bit of a jokester? y/n ")
-        if q3 == "y":
-            print("You're Skizz!")
-        else:
-            print("Then I have no idea who you are! but the moon is big!")
+    print("Invalid user")
