@@ -121,4 +121,4 @@ else:
         if q3 == "y":
             print("You're Skizz!")
         else:
-            print("Then I have no idea who you are!")
+            print("Then I have no idea who you are! but the moon is big!")
