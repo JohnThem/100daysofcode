@@ -125,20 +125,349 @@
 
 
 #Day6
-print("LOGIN SYSTEM")
-print("++++++++++++++++++++")
-username = input("What is your username? :")
-password = input("What is your password? :")
+#print("LOGIN SYSTEM")
+#print("++++++++++++++++++++")
+#username = input("What is your username? :")
+#password = input("What is your password? :")
 
-if username == "Elias" and password == "BiggestBird123":
-    print("Good morrow sire bird")
-    print("The moon is looking big today")
-    print("Please come in")
-elif username == "Idris" and password == "uhuhuhuh123":
-    print("Well hello there big 'dris")
-    print("Please come in")
-elif username == "Jaden" and password == "ILikePuppies123":
-    print("Welcome Jaden, to the land of computers")
-    print("Please come in")
+#if username == "Elias" and password == "BiggestBird123":
+    #print("Good morrow sire bird")
+    #print("The moon is looking big today")
+    #print("Please come in")
+#elif username == "Idris" and password == "uhuhuhuh123":
+    #print("Well hello there big 'dris")
+    #print("Please come in")
+#elif username == "Jaden" and password == "ILikePuppies123":
+    #print("Welcome Jaden, to the land of computers")
+    #print("Please come in")
+#else:
+    #print("Invalid user")
+
+#Day7
+
+def fakefan():
+    print("Wrong, your a fake fan!")
+
+def Bdubs():
+    print("Alright then, prove it")
+    q1 = input("Who did Bdubs boogey kill in session 1 of Last life? no caps :")
+    if q1 == "grian":
+        print("Good job")
+        q2 = input("What is Bdubs' highest placement? no caps or numbers :")
+        if q2 == "third":
+            print("Your good")
+            q3 = input("Alright final question, in which season was Bdubs eliminated by the void? no caps :")
+            if q3 == "simple life":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Etho():
+    print("Alright then, prove it")
+    q1 = input("What is Etho's full youtube channel name? no caps :")
+    if q1 == "ethoslab":
+        print("Good job")
+        q2 = input("Next question, who is Etho very well known for being with a lot of the time? no caps + use nickname:")
+        if q2 == "bdubs":
+            print("Your good")
+            q3 = input("Alright final question, who has killed Etho the most in the history of the life series? no caps + use nickname :")
+            if q3 == "scar":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def BigB():
+    print("Alright then, prove it")
+    q1 = input("Who was BigB's soulmate in Double life? no caps + use nickname :")
+    if q1 == "ren":
+        print("Good job")
+        q2 = input("Who eliminated BigB in Wild Life? no caps :")
+        if q2 == "bigbshell":
+            print("Your good")
+            q3 = input("Alright final question, who is the one player that BigB hasn't placed higher than? no caps + use nickname :")
+            if q3 == "gem":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Gem():
+    print("Alright then, prove it")
+    q1 = input("How many seasons has Gem participated in? no caps + no numbers :")
+    if q1 == "four":
+        print("Good job")
+        q2 = input("Next question, who has Gem been allied with the most overall? no caps + use nicknames :")
+        if q2 == "scott":
+            print("Your good")
+            q3 = input("Alright final question, Gem holds the record for highest number of hearts in the life series, with what number? no caps + use numbers :")
+            if q3 == "57.5":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Scar():
+    print("Alright then, prove it")
+    q1 = input("Which life series did Scar win? no caps :")
+    if q1 == "secret life":
+        print("Good job")
+        q2 = input("Next question, who eliminated Scar in wild life? no caps :")
+        if q2 == "escargo":
+            print("Your good")
+            q3 = input("Alright final question, how many eliminations did Scar cause in Secret life? no caps + use numbers :")
+            if q3 == "6":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Impulse():
+    print("Alright then, prove it")
+    q1 = input("Where did Impulse base in Last life? no caps :")
+    if q1 == "the southlands":
+        print("Good job")
+        q2 = input("Next question, who eliminated Impulse in Limited Life? no caps + use nicknames :")
+        if q2 == "martyn":
+            print("Your good")
+            q3 = input("Alright final question, who was impulse's teammate in Nice Life? no caps + use nickname :")
+            if q3 == "jimmy":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Lizzie():
+    print("Alright then, prove it")
+    q1 = input("In what season was Lizzie part of the Bamboozlers? no caps :")
+    if q1 == "wild life":
+        print("Good job")
+        q2 = input("Next question, in which season did Lizzie have no allies? no caps :")
+        if q2 == "secret life":
+            print("Your good")
+            q3 = input("Alright final question, who has Lizzie killed the most? no caps + use nickname :")
+            if q3 == "joel":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Mumbo():
+    print("Alright then, prove it")
+    q1 = input("How many series has Mumbo perticipated in? no caps + use numbers:")
+    if q1 == "4":
+        print("Good job")
+        q2 = input("Next question, In which season did Mumbo get his highest amount of kills? no caps :")
+        if q2 == "wild life":
+            print("Your good")
+            q3 = input("Alright final question, which season did Mumbo win? no caps + use nickname :")
+            if q3 == "second life":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Pearl():
+    print("Alright then, prove it")
+    q1 = input("Which life series did Pearl win? no caps :")
+    if q1 == "double life":
+        print("Good job")
+        q2 = input("Next question, what is the name of Pearl's alliance in Past Life? no caps :")
+        if q2 == "the villies":
+            print("Your good")
+            q3 = input("Alright final question, what is Skizz known to call Pearl? no caps + use nickname :")
+            if q3 == "pearlypop":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Ren():
+    print("Alright then, prove it")
+    q1 = input("In which life series did red winter come? no caps :")
+    if q1 == "third life":
+        print("Good job")
+        q2 = input("Next question, who is Ren often associated with? no caps + use nickname:")
+        if q2 == "martyn":
+            print("Your good")
+            q3 = input("Alright final question, how many times has Ren placed in the top 3? no caps + use number :")
+            if q3 == "2":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Skizz():
+    print("Alright then, prove it")
+    q1 = input("Which life series did Skizz not participate in? no caps :")
+    if q1 == "double life":
+        print("Good job")
+        q2 = input("Next question, what was the name of Skizz's alliance in Wild Life? no caps :")
+        if q2 == "the spanners":
+            print("Your good")
+            q3 = input("Alright final question, how many lives had Skizz lost at the end of Wild life, including zombies? no caps + use number :")
+            if q3 == "23":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Scott():
+    print("Alright then, prove it")
+    q1 = input("Which life series did Scott win? no caps :")
+    if q1 == "last life":
+        print("Good job")
+        q2 = input("Next question, who was Scotts soulmate in double life? no caps + use nickname :")
+        if q2 == "pearl":
+            print("Your good")
+            q3 = input("Alright final question, who has killed Scott the most? no caps + use nickname :")
+            if q3 == "martyn":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Joel():
+    print("Alright then, prove it")
+    q1 = input("Which life series did Joel win? no caps :")
+    if q1 == "wild life":
+        print("Good job")
+        q2 = input("Next question, who does Joel have a rivalry with? no caps + use nickname :")
+        if q2 == "scott":
+            print("Your good")
+            q3 = input("Alright final question, what was Joel's iconic quote in double life? no caps :")
+            if q3 == "the ship burns everything burns":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Grian():
+    print("Alright then, prove it")
+    q1 = input("Which life series did Grian win? no caps :")
+    if q1 == "third life":
+        print("Good job")
+        q2 = input("Next question, in which Life series did Grian have no allies at the end of the first session? no caps :")
+        if q2 == "secret life":
+            print("Your good")
+            q3 = input("Alright final question, who caused Grian to lose his third life in Wild life? no caps + use nickname :")
+            if q3 == "scar":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+
+
+print("---Fake Fan Finder---")
+fandom = input("Do you like the life series? y/n :")
+if fandom == "y":
+    print("Really, are you a true life series fan?")
+    character = input("Who's your favourite lifer? no caps + use nickname:")
+    if character == "grian":
+        Grian()
+
+    elif character == "bdubs":
+        Bdubs()
+
+    elif character == "bigb":
+        BigB()
+
+    elif character == "etho":
+        Etho()
+
+    elif character == "gem":
+        Gem()
+
+    elif character == "scar":
+        Scar()
+
+    elif character == "impulse":
+        Impulse()
+
+    elif character == "lizzie":
+        Lizzie()
+
+    elif character == "mumbo":
+        Mumbo()
+
+    elif character == "pearl":
+        Pearl()
+
+    elif character == "ren":
+        Ren()
+
+    elif character == "skizz":
+        Skizz()
+
+    elif character == "scott":
+        Scott()
+
+    elif character == "joel":
+        Joel()
+
+
+
+    elif fandom == "n":
+        print("That's a shame")
+        exit()
 else:
-    print("Invalid user")
+    print("Invalid response")
+    exit()
