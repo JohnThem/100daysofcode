@@ -538,12 +538,35 @@
  #   print("That's a shame")
   #  exit()
 #else:
- #   print("Invalid response")
+ #   print("Invalid response, Moon is Big")
   #  exit()
 
 #Day8
-print("--Affirmation generator---")
-name = input("What is your name? :")
-todo = input("What do you like to do? :")
-how = input("How are you feeling on a scale from 1 to 10? :")
-print(f"Hey, don't worry {name}, your gonna have a great day {todo} today, so your gonna feel even better than a {how}!")
+#print("--Affirmation generator---")
+#name = input("What is your name? :")
+#todo = input("What do you like to do? :")
+#how = input("How are you feeling on a scale from 1 to 10? :")
+#print(f"Hey, don't worry {name}, your gonna have a great day {todo} today, so your gonna feel even better than a {how}! ps the moon is big")
+
+#Day9
+print("=== Generation identifier ===")
+print("Let's determine your generation!")
+year = int(input("What year were you born?"))
+if year > 1882 and year < 1900:
+    print("Your generation is the Lost Generation!")
+elif year > 1900 and year < 1927:
+    print("Your generation is the Greatest Generation!")
+elif year > 1927 and year < 1945:
+    print("Your generation is the Silent Generation!")
+elif year > 1945 and year < 1964:
+    print("Your generation is the Baby Boomers!")
+elif year > 1964 and year < 1980:
+    print("Your generation is Generation X!")
+elif year > 1980 and year < 1996:
+    print("Your generation is the Millenials!")
+elif year > 1996 and year < 2012:
+    print("Your generation is Generation Z!")
+elif year > 2012 and year < 2026:
+    print("Your generation is Generation Alpha!")
+else:
+    print("Invalid response")
