@@ -395,6 +395,63 @@ def Joel():
     else:
         fakefan()
 
+def Jimmy():
+    print("Alright then, prove it")
+    q1 = input("What is Jimmy's infamous curse called? no caps :")
+    if q1 == "the canary curse":
+        print("Good job")
+        q2 = input("Next question, in which life series was the curse broken? no caps :")
+        if q2 == "secret life":
+            print("Your good")
+            q3 = input("Alright final question, what is jimmy's least favourite meme? no caps :")
+            if q3 == "2 nickels":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Tango():
+    print("Alright then, prove it")
+    q1 = input("Which life series did Tango come last? no caps :")
+    if q1 == "past life":
+        print("Good job")
+        q2 = input("Next question, where did Tango live in Third Life? no caps :")
+        if q2 == "the crastle":
+            print("Your good")
+            q3 = input("Alright final question, who killed Tango with a pickaxe in Past Life? no caps + use nickname :")
+            if q3 == "grian":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
+def Cleo():
+    print("Alright then, prove it")
+    q1 = input("Which life series did Cleo win? no caps :")
+    if q1 == "real life":
+        print("Good job")
+        q2 = input("Next question, in which season was Cleo known as mum to Scar and Bdubs? no caps :")
+        if q2 == "limited life":
+            print("Your good")
+            q3 = input("Alright final question, who betrayed Cleo in Last Life? no caps + use nickname :")
+            if q3 == "bigb":
+                print("Alright, you win, your a true fan")
+            else:
+                fakefan()
+
+        else:
+            fakefan()
+    else:
+        fakefan()
+
 def Grian():
     print("Alright then, prove it")
     q1 = input("Which life series did Grian win? no caps :")
@@ -463,11 +520,24 @@ if fandom == "y":
     elif character == "joel":
         Joel()
 
+    elif character == "jimmy":
+        Jimmy()
+
+    elif character == "tango":
+        Tango()
+
+    elif character == "cleo":
+        Cleo()
+
+    else:
+        print("Invalid input")
+        exit
 
 
-    elif fandom == "n":
-        print("That's a shame")
-        exit()
+
+elif fandom == "n":
+    print("That's a shame")
+    exit()
 else:
     print("Invalid response")
     exit()
