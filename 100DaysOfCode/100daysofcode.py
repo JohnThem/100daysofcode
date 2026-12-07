@@ -584,11 +584,25 @@
 
 #Day11
 print("---How many seconds in a year?---")
-secinhour = 60*60
-secinday = secinhour*24
-#jan = 31 feb = 28 mar = 31 april = 30 may = 31 june = 30 july = 31 august = 31 sep = 30 oct = 31 nov = 30 dec = 31
-secinjan = secinday*31
-secinfeb = secinday*28
-secinapril = secinday*30
-secinyear = (secinjan*7) + secinfeb + (secinapril*4)
-print(f"There are {secinyear} seconds in a year")
+leap = input("Is the year a leap year? y/n :")
+if leap == "n":
+    secinhour = 60*60
+    secinday = secinhour*24
+    #jan = 31 feb = 28 mar = 31 april = 30 may = 31 june = 30 july = 31 august = 31 sep = 30 oct = 31 nov = 30 dec = 31
+    secinjan = secinday*31
+    secinfeb = secinday*28
+    secinapril = secinday*30
+    secinyear = (secinjan*7) + secinfeb + (secinapril*4)
+    print(f"There are {secinyear} seconds in a year")
+
+elif leap == "y":
+    secinhour = 60*60
+    secinday = secinhour*24
+    secinjan = secinday*31
+    secinfeb = secinday*29
+    secinapril = secinday*30
+    secinyear = (secinjan*7) + secinfeb + (secinapril*4)
+    print(f"There are {secinyear} seconds in a year")
+
+else:
+    print("Invalid input")
