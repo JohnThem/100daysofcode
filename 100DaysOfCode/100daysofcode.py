@@ -572,12 +572,23 @@
 #    print("Invalid response, the moon is big")
 
 #Day10
-print("---Tip calculator---")
-owed = int(input("How much is the bill? :"))
-tip = int(input("What percentage do you want to tip? :"))
-split = int(input("How many people do you want to split the bill between?"))
-tipfinal = (tip/100) + 1
-final = owed*tipfinal
-finalsplit = final/split
-moonisbig = round(finalsplit, 2)
-print(f"You each owe {moonisbig}")
+#print("---Tip calculator---")
+#owed = int(input("How much is the bill? :"))
+#tip = int(input("What percentage do you want to tip? :"))
+#split = int(input("How many people do you want to split the bill between?"))
+#tipfinal = (tip/100) + 1
+#final = owed*tipfinal
+#finalsplit = final/split
+#moonisbig = round(finalsplit, 2)
+#print(f"You each owe {moonisbig}")
+
+#Day11
+print("---How many seconds in a year?---")
+secinhour = 60*60
+secinday = secinhour*24
+#jan = 31 feb = 28 mar = 31 april = 30 may = 31 june = 30 july = 31 august = 31 sep = 30 oct = 31 nov = 30 dec = 31
+secinjan = secinday*31
+secinfeb = secinday*28
+secinapril = secinday*30
+secinyear = (secinjan*7) + secinfeb + (secinapril*4)
+print(f"There are {secinyear} seconds in a year")
